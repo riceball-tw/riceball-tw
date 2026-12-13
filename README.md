@@ -8,17 +8,17 @@
 ---
 
 <!--START_SECTION:feed-->
-#### [Ratchet Mechanism to Enforce Cryptographic Agility](https:&#x2F;&#x2F;www.webdong.dev&#x2F;en&#x2F;post&#x2F;crypto-agility-with-ratchet&#x2F;) 
-A mechanism like ratchet, moves only forward and prevents reversal, allowing new algorithms to be rolled out gradually while old ones are phased out.
-#### [实现棘轮机制，强制落实密码敏捷性](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-cn&#x2F;post&#x2F;crypto-agility-with-ratchet&#x2F;) 
-上一篇文章：密码敏捷性：把「密码终有一天会被攻破」作为系统设计前提提到了一种类似棘轮只能单向前进、防止逆转的机制，可以逐步推出新算法并淘汰旧算法，基于这个概念整理成了一个简单的 Go 库 riceball-tw&#x2F;ratchet。
-#### [實作棘輪機制達成強制密碼學敏捷性](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;post&#x2F;crypto-agility-with-ratchet&#x2F;) 
+#### [不把指標當作前進方向](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;notes&#x2F;about-performance-evaluation&#x2F;) 
+最近遇到一個情況是被人問到如果把工作分出去，會不會讓績效變差？因為績效評估上事蹟會減少。我從兩個面向來思考： 1. 從管理的角度：想到一句話是古德哈特定律的：「當一項指標變成目標時，它就不再是一個好指標」。指標最好只拿來衡量片面的價值，一但把指標視為方向，就容易本末倒置在盲目追尋指標當中。 2.…
+#### [sh 與 bash 的差別？](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;notes&#x2F;sh-vs-bash&#x2F;) 
+忘了在哪執行個 Shell Script 檔案 .sh 出了錯，原因是因為用 sh 而非 bash，當時沒有想太多，之後檢討才發現把 sh 和 bash 當成同一種東西了。 sh 是標準，bash 是實作 sh 不是某支特定的程式，而是 POSIX 定義的一組 shell 介面規範。系統上的…
+#### [實作棘輪機制達成強制密碼學敏捷性](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;posts&#x2F;crypto-agility-with-ratchet&#x2F;) 
 上一篇文章：密碼學敏捷性：把「密碼有天會被攻破」作為系統設計前提提到了一種類似棘輪只能單向前進防止逆轉的機制，可以逐步推出新算法並淡出舊算法，基於這個概念整理成一個簡單的 Go 函式庫 riceball-tw&#x2F;ratchet。
-#### [Crypto Agility: Make algorithms change safely](https:&#x2F;&#x2F;www.webdong.dev&#x2F;en&#x2F;post&#x2F;crypto-agility&#x2F;) 
-An algorithm that is secure today may not remain secure in ten years. Explores cryptographic agility through history, challenges, and practical examples.
-#### [密码学敏捷性：把「密码算法终有一天会被攻破」作为系统设计前提](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-cn&#x2F;post&#x2F;crypto-agility&#x2F;) 
-计算能力会增强、密码分析会进步、实现漏洞会被发现，合规要求也会改变，今天安全的算法，不代表十年后仍然安全，真正困难的不是选出一个新算法，而是在不中断服务、不丢失旧数据的情况下替换它。本文从历史、背景、问题与实际解决示例出发，探讨密码学敏捷性。
-#### [密碼學敏捷性：把「密碼有天會被攻破」作為系統設計前提](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;post&#x2F;crypto-agility&#x2F;) 
+#### [密碼學敏捷性：把「密碼有天會被攻破」作為系統設計前提](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;posts&#x2F;crypto-agility&#x2F;) 
 計算能力會增加、密碼分析會進步、實作漏洞會被發現，合規要求也會改變，今天安全的演算法，不代表十年後仍然安全，真正困難的不是選到一個新演算法，而是在不中斷服務、不遺失舊資料的情況下換掉它。從歷史、背景、問題與真實解決範例進行探討密碼學敏捷性。
+#### [使用 Bash 製作一個 release 分支自動同步工具](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;posts&#x2F;build-a-git-release-backporting-tool&#x2F;) 
+注意到一個反覆出現卻又容易被低估的痛點：當從主幹分支切出 release 分支後，接下來一到兩週內，每個落在主幹上的 hotfix 都必須被 cherry-pick 回到 release 分支，而任何一個錯誤都會讓 release 分支處於不一致的狀態。
+#### [紀錄尋找最適合在瀏覽器裡面跑的快速雜湊函式 - cyrb53](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;notes&#x2F;hash-in-browser&#x2F;) 
+最近在處理前端資料表單時需要一個雜湊函式把所有的欄位精簡為一串 id 方便儲存欄位偏好到後端，無關安全性且速度應該也不是太大重點。 如果雜湊函式最有名直覺想到MD5或 SHA-2 ，但不是要引入額外的套件就是 API 是非同步的（Web Crypto API…
 <!--END_SECTION:feed-->
 
