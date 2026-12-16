@@ -8,6 +8,8 @@
 ---
 
 <!--START_SECTION:feed-->
+#### [為什麼在 AI 時代 ___ 會消失](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;notes&#x2F;role-in-ai&#x2F;) 
+最近聊到設計開發流程，是應該先有設計再進行開發？還是先開發再同步設計？ 當然是先設計再開發不是嗎？！開發根據設計實踐，設計根據產品文件實踐，一直都是這麼運作的，我們有專精的人才做專門的事。 但在 AI…
 #### [不把指標當作前進方向](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;notes&#x2F;about-performance-evaluation&#x2F;) 
 最近遇到一個情況是被人問到如果把工作分出去，會不會讓績效變差？因為績效評估上事蹟會減少。我從兩個面向來思考： 1. 從管理的角度：想到一句話是古德哈特定律的：「當一項指標變成目標時，它就不再是一個好指標」。指標最好只拿來衡量片面的價值，一但把指標視為方向，就容易本末倒置在盲目追尋指標當中。 2.…
 #### [sh 與 bash 的差別？](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;notes&#x2F;sh-vs-bash&#x2F;) 
@@ -18,7 +20,5 @@
 計算能力會增加、密碼分析會進步、實作漏洞會被發現，合規要求也會改變，今天安全的演算法，不代表十年後仍然安全，真正困難的不是選到一個新演算法，而是在不中斷服務、不遺失舊資料的情況下換掉它。從歷史、背景、問題與真實解決範例進行探討密碼學敏捷性。
 #### [使用 Bash 製作一個 release 分支自動同步工具](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;posts&#x2F;build-a-git-release-backporting-tool&#x2F;) 
 注意到一個反覆出現卻又容易被低估的痛點：當從主幹分支切出 release 分支後，接下來一到兩週內，每個落在主幹上的 hotfix 都必須被 cherry-pick 回到 release 分支，而任何一個錯誤都會讓 release 分支處於不一致的狀態。
-#### [紀錄尋找最適合在瀏覽器裡面跑的快速雜湊函式 - cyrb53](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;notes&#x2F;hash-in-browser&#x2F;) 
-最近在處理前端資料表單時需要一個雜湊函式把所有的欄位精簡為一串 id 方便儲存欄位偏好到後端，無關安全性且速度應該也不是太大重點。 如果雜湊函式最有名直覺想到MD5或 SHA-2 ，但不是要引入額外的套件就是 API 是非同步的（Web Crypto API…
 <!--END_SECTION:feed-->
 
