@@ -8,6 +8,8 @@
 ---
 
 <!--START_SECTION:feed-->
+#### [用 Style Dictionary 與 DTCG 格式同步多端產品的設計令牌](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;posts&#x2F;design-token-sync-between-ui&#x2F;) 
+同一個產品可能同時有 web、desktop app、mobile 在做 UI，每一端各維護一份顏色和間距定義，改設計時很容易漏掉某一端。這篇記錄用 DTCG 格式寫一份令牌，再用 Style Dictionary 匯出到各端，並用 CI&#x2F;CD 同步更新的做法。
 #### [為什麼在 AI 時代 ___ 會消失](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;notes&#x2F;role-in-ai&#x2F;) 
 最近聊到設計開發流程，是應該先有設計再進行開發？還是先開發再同步設計？ 當然是先設計再開發不是嗎？！開發根據設計實踐，設計根據產品文件實踐，一直都是這麼運作的，我們有專精的人才做專門的事。 但在 AI…
 #### [不把指標當作前進方向](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;notes&#x2F;about-performance-evaluation&#x2F;) 
@@ -18,7 +20,5 @@
 上一篇文章：密碼學敏捷性：把「密碼有天會被攻破」作為系統設計前提提到了一種類似棘輪只能單向前進防止逆轉的機制，可以逐步推出新算法並淡出舊算法，基於這個概念整理成一個簡單的 Go 函式庫 riceball-tw&#x2F;ratchet。
 #### [密碼學敏捷性：把「密碼有天會被攻破」作為系統設計前提](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;posts&#x2F;crypto-agility&#x2F;) 
 計算能力會增加、密碼分析會進步、實作漏洞會被發現，合規要求也會改變，今天安全的演算法，不代表十年後仍然安全，真正困難的不是選到一個新演算法，而是在不中斷服務、不遺失舊資料的情況下換掉它。從歷史、背景、問題與真實解決範例進行探討密碼學敏捷性。
-#### [使用 Bash 製作一個 release 分支自動同步工具](https:&#x2F;&#x2F;www.webdong.dev&#x2F;zh-tw&#x2F;posts&#x2F;build-a-git-release-backporting-tool&#x2F;) 
-注意到一個反覆出現卻又容易被低估的痛點：當從主幹分支切出 release 分支後，接下來一到兩週內，每個落在主幹上的 hotfix 都必須被 cherry-pick 回到 release 分支，而任何一個錯誤都會讓 release 分支處於不一致的狀態。
 <!--END_SECTION:feed-->
 
